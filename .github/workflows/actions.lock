@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/depup.yml':
         - 'actions/checkout@v7.0.1'
-        - 'peter-evans/create-pull-request@v8.1.5'
+        - 'peter-evans/create-pull-request@v8.1.6'
         - 'reviewdog/action-depup@v1.6.10'
     '.github/workflows/labels.yml':
         - 'actions/checkout@master'
@@ -53,9 +53,9 @@ dependencies:
         commit: 'sha1-27295bcfbcb0c5480e9ab0d3b4b08ce5cd9d3bb9'
         owner_id: 3685876
         repo_id: 160574490
-    'peter-evans/create-pull-request@v8.1.5':
-        ref: 'v8.1.5'
-        commit: 'sha1-e5b5aa8e18f676760a46ca8f5678522165749f77'
+    'peter-evans/create-pull-request@v8.1.6':
+        ref: 'v8.1.6'
+        commit: 'sha1-9f65713476493cc4f5e5936bffc153e912e103d6'
         owner_id: 18365890
         repo_id: 197176365
     'reviewdog/action-depup@v1.6.10':
